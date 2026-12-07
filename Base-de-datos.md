@@ -4,6 +4,8 @@
 
 <img width="1376" height="768" alt="Diagrama-ER-Conceptual-Gestor-de-Historias-de-Usuario-image-2" src="https://github.com/user-attachments/assets/c1373bc6-c47e-4934-8cf1-fcf0a7440a5e" />
 
+<img width="986" height="1049" alt="image" src="https://github.com/user-attachments/assets/b3365f6a-8dee-48a2-a905-1c792c5fb385" />
+
 ## Tablas
 | Grupo | Tablas |
 |---|---|
