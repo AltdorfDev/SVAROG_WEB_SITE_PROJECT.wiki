@@ -21,9 +21,6 @@
 - Cada creación, edición, cambio de estado, eliminación, inicio y cierre de sesión y cambio de contraseña queda en la bitácora.
 
 ## Pantallas
-<!-- CAPTURA: tablero.png (tablero completo) -->
-<!-- CAPTURA: lista-historias.png (lista con filtros y paginación) -->
-<!-- CAPTURA: historia-nueva.png (formulario de nueva historia) -->
-<!-- CAPTURA: historia-detalle.png (detalle con pruebas y comentarios) -->
-<!-- CAPTURA: historia-eliminar.png (confirmación de eliminación) -->
-<!-- CAPTURA: cambiar-contrasena.png (cambio de contraseña) -->
+<img width="984" height="859" alt="Captura de pantalla 2026-12-06 235624" src="https://github.com/user-attachments/assets/553708c3-656c-4eea-8982-23d13845ba6f" />
+<img width="1088" height="796" alt="Captura de pantalla 2026-12-07 001318" src="https://github.com/user-attachments/assets/8d139528-fd52-4d23-b23d-81a67ce5816b" />
+<img width="1091" height="611" alt="image" src="https://github.com/user-attachments/assets/d0a18188-8952-46b6-954a-f3b9e5641c3d" />
