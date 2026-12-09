@@ -7,13 +7,13 @@
 ## Pasos
 1. Inicia **Apache** y **MySQL** desde el panel de control de XAMPP.
 
-<img width="664" height="432" alt="Captura de pantalla 2026-12-09 152516" src="https://github.com/user-attachments/assets/8c3e7c7d-c7c1-4ff5-8643-bde7958b4309" />
+<img width="664" height="432" alt="Captura de pantalla 2026-12-09 152516" src="https://github.com/user-attachments/assets/e6f4e91f-ecf5-476e-8746-382744f7d1c3" />
 
 2. Copia la carpeta del proyecto dentro de `htdocs` de XAMPP.
 3. Abre **phpMyAdmin** y crea la base de datos `gestor_historias` con cotejamiento `utf8mb4_unicode_ci`.
 4. Importa la estructura y, después, los datos de prueba. El repositorio no incluye la base de datos: debe importarse una con las características descritas en [[Base de datos]].
 
-<img width="1014" height="416" alt="Captura de pantalla 2026-12-07 000445" src="https://github.com/user-attachments/assets/8724d627-b781-40ee-8d00-921822d1d945" />
+<img width="1122" height="490" alt="Captura de pantalla 2026-12-09 152729" src="https://github.com/user-attachments/assets/8563609f-780a-417a-9597-97ffa4cac5fc" />
 
 5. Configura los datos de conexión (servidor, base, usuario y contraseña) en el archivo de conexión del proyecto. No subas credenciales reales al repositorio.
 6. Abre `http://localhost/` seguido del nombre de la carpeta del proyecto e inicia sesión.
