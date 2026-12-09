@@ -1,6 +1,6 @@
 # Base de datos
 
-**Nombre:** `gestor_historias` · **Motor:** InnoDB · **Codificación:** utf8mb4 · **Contenido:** 15 tablas, 20 llaves foráneas y la vista `v_tablero`.
+**Nombre:** `gestor_historias` · **Motor:** InnoDB · **Codificación:** utf8mb4 · **Contenido en la v0.2:** 15 tablas, 20 llaves foráneas y la vista `v_tablero`. El modelo crecerá con las próximas funciones (ver [[Hoja de ruta]]).
 
 <img width="1376" height="768" alt="Diagrama-ER-Conceptual-Gestor-de-Historias-de-Usuario-image-2" src="https://github.com/user-attachments/assets/c1373bc6-c47e-4934-8cf1-fcf0a7440a5e" />
 
