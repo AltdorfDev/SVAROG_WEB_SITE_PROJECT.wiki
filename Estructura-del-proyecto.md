@@ -1,5 +1,6 @@
-# Estructura del proyecto
+## Estructura del proyecto (v0.2)
 
+Esta es la estructura de archivos de la versión 0.2; cambiará conforme se agreguen módulos.
 ```
 SVAROG/
 ├── conexion.php               Conexión a la base de datos (PDO)
