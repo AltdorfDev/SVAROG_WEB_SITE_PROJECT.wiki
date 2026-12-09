@@ -7,7 +7,7 @@
 ## Pasos
 1. Inicia **Apache** y **MySQL** desde el panel de control de XAMPP.
 
-<img width="665" height="434" alt="Captura de pantalla 2026-12-07 000327" src="https://github.com/user-attachments/assets/8feffff0-7a0b-4739-bbc6-e86958e4a150" />
+<img width="664" height="432" alt="Captura de pantalla 2026-12-09 152516" src="https://github.com/user-attachments/assets/8c3e7c7d-c7c1-4ff5-8643-bde7958b4309" />
 
 2. Copia la carpeta del proyecto dentro de `htdocs` de XAMPP.
 3. Abre **phpMyAdmin** y crea la base de datos `gestor_historias` con cotejamiento `utf8mb4_unicode_ci`.
