@@ -23,7 +23,7 @@
 - `CASCADE` para los comentarios, pruebas, archivos y autorización de una historia.
 - `SET NULL` para el responsable de una historia y para la prueba de un archivo adjunto.
 
-## Vista `v_tablero`
+## Vista `v_tablero` (regla vigente en la v0.2)
 Calcula el color de alerta de cada tarjeta:
 - **Rojo:** la última prueba fue fallida, o la historia no está desplegada y su fecha límite ya pasó.
 - **Naranja:** faltan 7 días o menos para la fecha límite.
@@ -33,3 +33,14 @@ El umbral de días se toma de `configuracion_alerta` y el cálculo usa la fecha 
 
 ## Seguridad en los datos
 Contraseñas cifradas con `password_hash()`, correo único y usuarios desactivados en lugar de borrados.
+
+## Cambios planeados en el modelo
+Estos cambios aún no están implementados; se registran para mantener la documentación alineada con los issues.
+
+| Cambio | Motivo | Estado |
+|---|---|---|
+| Tabla de historial de reprogramaciones | Guardar fecha anterior, fecha nueva, motivo, usuario y fecha de cada cambio de fecha límite | Planeado |
+| Tabla de notificaciones | Avisos dentro del sitio (vencimiento, aviso previo y prueba fallida) con estado de lectura | Planeado |
+| Ampliación de `v_tablero` | Indicar el motivo del rojo (vencida o prueba fallida) y los días de retraso | Planeado |
+
+Las tablas, llaves foráneas y datos de ejemplo se ampliarán conforme se implementen estas funciones.
