@@ -14,6 +14,10 @@ El seguimiento de las historias de usuario, las pruebas y los despliegues está 
 ## Tecnología
 PHP con PDO, MySQL o MariaDB (XAMPP), HTML y CSS. Un framework ligero de JavaScript se incorporará más adelante.
 
+## Calidad y seguimiento
+- Cada cambio se revisa automáticamente con GitHub Actions (sintaxis de PHP, HTML, CSS y JavaScript, y scripts SQL cuando están en el repositorio).
+- Los errores y las mejoras se registran en **Issues**, con plantillas para reporte de errores y para mejoras.
+
 ## Contenido de la Wiki
 - [[Instalación]]
 - [[Estructura del proyecto]]
